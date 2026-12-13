@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>MiniFolio</title>
+    <style>
+        body{
+            background-color: #ede9fe;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 40px;
+        }
+        #container
+        {
+            background-color: #f5f3ff;
+            max-width: 600px;
+            margin: auto;
+            padding: 40px;
+            border-radius: 14px;
+        }
+        h1 , #about , #skills , #hidden , #actions{
+            text-align: center;
+
+        }
+        b , .skill{
+            color: #6d28d9;
+        }
+        .skill{
+            display: inline-block;
+            margin: 5px;
+            background-color: white;
+        padding: 8px 14px ;
+        border-radius: 20px;
+        font-weight: bold;       
+    }
+    button{
+        background-color: #6d28d9;
+        color: white;
+        padding: 12px 18px;
+        border: none;
+        border-radius: 8px;
+        margin: 20px 5px;
+    font-weight: bold;
+    }
+    #hidden{
+        display: none;
+        padding: 16px;
+        background-color: white;
+        border-radius: 8px;
+
+    }
+
+    </style>
+ </head>
+ <body>
+    <div id = "container">
+        <h1>Subhra</h1>
+        <p id="about"> Hi, I am learning <b>MERN Stack</b> development</p>
+        <div id="skills">
+            <p class="skill">HTML</p>
+            <p class="skill">CSS</p>
+            <p class="skill">JavaScript</p>
+        </div>
+        <div id ="actions">
+            <button onclick="showAbout()">About Me</button>
+            <button onclick="showCert()">Certificate</button>
+            <button onclick="showContact()">Contact Me</button>
+            <button onclick="showProjects()">Projects</button>
+        </div>
+        <div id="hidden"></div>
+    </div>
+    <script>
+        let box = document.getElementById("hidden");
+        function showAbout()
+        {
+            box.style.display = "block";
+            box.innerText = "Currently Pursuing Computer Engineering";
+        }
+         function showCert()
+        {
+            box.style.display = "block";
+            box.innerText = "Java Full Stack Developer";
+        }
+         function showContact()
+        {
+            box.style.display = "block";
+            box.innerText = "8591017314 / subhra.soubhagya.parija@gmail.com";
+        }
+         function showProjects()
+        {
+            box.style.display = "block";
+            box.innerText = "VBS (Virtual Banking System)";
+        }
+
+
+    </script>
+ </body>
+ </html>
